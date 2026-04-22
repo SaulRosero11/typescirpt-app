@@ -1,20 +1,19 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StatusBar } from "expo-status-bar";
+import { Text, View, StyleSheet } from "react-native";
+import { TiposBasicos } from "./src/screens/TiposBasicos";
+import { ObjetosLiterales } from "./src/screens/ObjetosLiterales";
+import { Funciones } from "./src/screens/Funciones";
+import { Ejercicios } from "./src/screens/Ejercicios";
 
-export default function App() {
+const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <>
+      {/* <TiposBasicos text={"TIPOS BÁSICOS"} /> */}
+      {/* <ObjetosLiterales />
+      <Funciones /> */}
+      <Ejercicios />
+    </>
   );
-}
+};
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
